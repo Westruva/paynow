@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Zero-dependency, typed Paynow Zimbabwe client for Node: mobile express checkout, status polling and hash verification.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Westruva/paynow.git"
+  },
+  "homepage": "https://github.com/Westruva/paynow#readme",
+  "bugs": {
+    "url": "https://github.com/Westruva/paynow/issues"
+  },
   "type": "module",
   "engines": {
     "node": ">=20"
